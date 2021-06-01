@@ -1,5 +1,0 @@
-# Metadata
-
-¿Para que sirve?
-
-
