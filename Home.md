@@ -2,7 +2,7 @@
 
 ***
 ## Intro: ¿que es esto?
-## Matadata: ¿Qué es y para qué sirve?
+## [Metadata](https://github.com/lavoragine/del-MS-a-la-tienda/wiki/Metadata): ¿Qué es y para qué sirve?
 ### 
 
 ***
