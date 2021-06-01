@@ -2,7 +2,7 @@
 
 ***
 ## Intro: ¿que es esto?
-## Metadata: ¿Qué es y para qué sirve?
+## Matadata: ¿Qué es y para qué sirve?
 ### 
 
 ***
