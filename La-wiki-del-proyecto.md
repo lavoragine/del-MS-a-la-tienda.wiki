@@ -3,3 +3,4 @@
 ## Git: comandos básicos
 ## Pandoc: comandos básicos
 ## Metadata: una guía rápida
+## [Bibliografía](https://github.com/lavoragine/del-MS-a-la-tienda/wiki/bibliografia)
