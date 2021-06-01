@@ -1,0 +1,1 @@
+1. Al principìo fue la línea de comandos, Neal Stephenson. Disponible [aquí](https://www.traficantes.net/sites/default/files/pdfs/En%20el%20principio%20fue...-TdS.pdf), _en PDF_
